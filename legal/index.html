@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#060606">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Limited (DeathClock) privacy policy and terms of use.">
+  <link rel="icon" href="../icon.png">
+  <title>Limited — Legal</title>
+  <style>
+    :root { --void:#060606; --ink:#11100d; --bone:#f0eadc; --gold:#d8b45b; --gold-dim:#806a36; --ash:#aaa296; --muted:#726d65; --line:#2a2721; }
+    * { box-sizing:border-box; }
+    html { background:var(--void); color:var(--bone); scroll-behavior:smooth; }
+    body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:radial-gradient(circle at 92% 0,rgba(216,180,91,.10),transparent 28rem),var(--void); }
+    a { color:var(--gold); }
+    button,select { font:inherit; }
+    .time-rail { position:fixed; z-index:5; left:clamp(18px,4vw,52px); top:0; bottom:0; width:1px; background:var(--line); pointer-events:none; }
+    .time-used { width:1px; height:0; background:var(--gold-dim); }
+    .time-now { position:absolute; left:-4px; top:0; width:9px; height:9px; border-radius:50%; background:var(--gold); box-shadow:0 0 18px rgba(216,180,91,.65); }
+    .shell { width:min(920px,calc(100% - 72px)); margin:0 auto; padding:64px 0 96px; }
+    header { padding:0 0 34px; border-bottom:1px solid var(--gold-dim); }
+    .brand { margin:0; color:var(--gold); font-family:ui-monospace,"SFMono-Regular",Consolas,monospace; font-size:.72rem; letter-spacing:.28em; }
+    .hero { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:36px; align-items:end; margin-top:32px; }
+    h1 { margin:0; max-width:700px; font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:clamp(2.5rem,7vw,5.6rem); line-height:.98; letter-spacing:-.045em; }
+    .intro { margin:20px 0 0; max-width:620px; color:var(--ash); font-size:.95rem; line-height:1.8; }
+    .mark { width:72px; height:108px; border:1px solid var(--gold-dim); border-radius:50%; position:relative; transform:rotate(8deg); }
+    .mark::after { content:""; position:absolute; left:18px; right:18px; top:53px; height:1px; background:var(--gold); transform:rotate(-22deg); }
+    .controls { position:sticky; z-index:4; top:0; display:flex; flex-wrap:wrap; gap:10px; align-items:center; padding:18px 0; background:linear-gradient(var(--void) 72%,transparent); }
+    .document-tabs { display:flex; gap:8px; }
+    .tab { min-height:42px; padding:0 17px; border:1px solid var(--line); border-radius:999px; color:var(--ash); background:var(--ink); cursor:pointer; }
+    .tab[aria-selected="true"] { color:var(--void); border-color:var(--gold); background:var(--gold); font-weight:750; }
+    .language-wrap { margin-left:auto; position:relative; }
+    .language-wrap::after { content:"⌄"; position:absolute; right:14px; top:9px; color:var(--gold); pointer-events:none; }
+    select { min-height:42px; padding:0 42px 0 15px; appearance:none; border:1px solid var(--line); border-radius:999px; color:var(--bone); background:var(--ink); cursor:pointer; }
+    button:focus-visible,select:focus-visible,a:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+    .legal-document { padding-top:26px; }
+    .legal-document > h2:first-child { margin-top:0; }
+    .legal-document h2 { margin:62px 0 17px; padding-top:12px; border-top:1px solid var(--line); font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.45rem,3vw,2rem); font-weight:400; line-height:1.25; }
+    .legal-document p,.legal-document li { color:var(--ash); font-size:.98rem; line-height:1.9; }
+    .legal-document p { margin:0 0 14px; }
+    .legal-document .meta { color:var(--muted); font-family:ui-monospace,"SFMono-Regular",Consolas,monospace; font-size:.76rem; line-height:1.7; margin-bottom:4px; }
+    .legal-document ul { margin:12px 0 22px; padding-left:1.25rem; }
+    .legal-document li { padding-left:.35rem; margin-bottom:7px; }
+    .legal-document li::marker { color:var(--gold); }
+    footer { margin-top:72px; padding-top:24px; border-top:1px solid var(--gold-dim); display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; color:var(--muted); font-size:.78rem; }
+    .noscript { padding:14px; border:1px solid var(--gold-dim); color:var(--bone); }
+    @media (max-width:640px) {
+      .shell { width:calc(100% - 54px); margin-left:42px; padding-top:40px; }
+      .hero { grid-template-columns:1fr; gap:0; }
+      .mark { display:none; }
+      .controls { align-items:stretch; }
+      .document-tabs { width:100%; }
+      .tab { flex:1; padding-inline:8px; }
+      .language-wrap { width:100%; margin-left:0; }
+      select { width:100%; }
+    }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    @media print { .time-rail,.controls,.mark { display:none; } body { background:#fff; color:#111; } .shell { width:100%; padding:0; } .legal-document p,.legal-document li,.intro { color:#333; } header { border-bottom:1px solid #999; } footer { color:#555; } }
+  </style>
+</head>
+<body>
+  <div class="time-rail" aria-hidden="true"><div class="time-used"></div><div class="time-now"></div></div>
+  <main class="shell">
+    <header>
+      <p class="brand">LIMITED · LEGAL</p>
+      <div class="hero"><div><h1>Clear terms for finite time.</h1><p class="intro">Privacy and service terms for Limited (project name DeathClock). No account, no advertising, and no operator-controlled collection of your goals or records.</p></div><div class="mark" aria-hidden="true"></div></div>
+    </header>
+    <div class="controls" aria-label="Document controls">
+      <div class="document-tabs" role="tablist" aria-label="Legal document">
+        <button class="tab" type="button" role="tab" data-select-document="privacy">Privacy</button>
+        <button class="tab" type="button" role="tab" data-select-document="terms">Terms</button>
+      </div>
+      <label class="language-wrap"><span hidden>Language</span><select id="language" aria-label="Language"><option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option><option value="zh-CN">简体中文</option><option value="zh-TW">繁體中文</option><option value="es">Español</option></select></label>
+    </div>
+    <noscript><p class="noscript">JavaScript is required only to switch languages. The Korean source documents remain available in this repository.</p></noscript>
+    <section id="documents"><article class="legal-document" data-document="privacy" data-language="ko" lang="ko-KR" hidden><h2>유한(DeathClock) 개인정보처리방침</h2>
+<p class="meta">최종 업데이트: 2026-08-10</p>
+<p class="meta">시행일: 2026-08-10</p>
+<p class="meta">버전: 1.2</p>
+<p class="meta">운영자: fireway365</p>
+<p class="meta">문의: fireway365@gmail.com</p>
+<h2>1. 개요</h2>
+<p>유한(프로젝트명 DeathClock, 이하 “앱”)은 삶의 유한성과 사용자가 정한 목표일까지의 시간을 시각화하고, 집중 및 행동 기록을 기기에 보관하는 개인 성찰 도구입니다. 운영자는 이용자의 개인정보를 중요하게 생각하며 이 처리방침을 통해 앱이 정보에 접근하고 처리하는 방식을 설명합니다.</p>
+<h2>2. 계정 및 서버 수집</h2>
+<p>앱은 회원가입, 로그인 또는 사용자 계정을 제공하지 않습니다. 운영자는 앱을 통해 이용자의 개인정보나 사용자 생성 데이터를 서버로 수집하거나 제3자에게 공유하지 않습니다.</p>
+<p>앱에는 광고, 사용 분석, 오류 수집, 클라우드 동기화, 인앱 결제 SDK가 포함되어 있지 않습니다. Android 자동 백업과 원격 OTA 업데이트도 비활성화되어 있습니다.</p>
+<h2>3. 기기 안에서 처리하는 정보</h2>
+<p>이용자가 기능을 선택해 사용하는 경우 다음 정보가 기기 안에서만 처리될 수 있습니다.</p>
+<ul>
+<li>생년월일, 국가 기준, 성별, 키, 몸무게</li>
+<li>흡연, 운동, 음주, 수면에 관한 선택 답변</li>
+<li>위 입력값으로 계산한 성찰용 예상 시간과 표시 설정</li>
+<li>목표 제목, 미래 상태, 현재 상태, 원하는 상태, 목표 날짜 및 카테고리</li>
+<li>이용자가 시스템 사진 선택기에서 직접 선택한 목표 사진</li>
+<li>집중 시간, 행동 여부, 행동 메모 및 기록 시각</li>
+<li>홈 화면 위젯에 표시할 목표 또는 삶의 기준일 설정</li>
+<li>앱 언어와 선택된 대표 목표 등 환경설정</li>
+</ul>
+<p>이 정보는 SQLite 데이터베이스, 앱 전용 파일 영역 및 로컬 설정 저장소에 보관됩니다. 운영자는 해당 정보에 접근할 수 없습니다.</p>
+<h2>4. 사진 접근</h2>
+<p>앱은 목표 이미지를 설정할 때 Android 시스템 사진 선택기를 엽니다. 이용자가 선택한 사진에만 접근하며 카메라, 마이크 또는 전체 사진 보관함에 대한 광범위한 접근 권한을 요청하지 않습니다. 선택한 사진은 앱 전용 영역으로 복사되어 기기에 저장됩니다.</p>
+<h2>5. 백업 내보내기 및 가져오기</h2>
+<p>이용자가 설정에서 “백업 내보내기”를 직접 실행하면 목표, 기록, 설정과 사진 데이터가 포함될 수 있는 JSON 파일을 앱 캐시 영역에 생성하고 Android 공유 시트를 엽니다. 파일은 별도로 암호화되지 않습니다.</p>
+<p>어느 앱, 클라우드 드라이브, 이메일 또는 저장 위치로 보낼지는 이용자가 직접 선택합니다. 선택된 외부 서비스에서의 처리는 해당 서비스의 개인정보처리방침과 약관을 따르며 운영자는 전송 대상이나 파일 내용을 수집하지 않습니다.</p>
+<p>공용 기기나 신뢰할 수 없는 앱으로 백업 파일을 보내지 말고, 필요한 경우 안전한 저장소를 사용하시기 바랍니다. 백업 가져오기는 이용자가 직접 고른 JSON 파일을 기기 안에서 읽어 기존 로컬 데이터에 복원합니다.</p>
+<h2>6. 보관 및 삭제</h2>
+<p>앱 데이터는 이용자가 삭제할 때까지 기기에 보관됩니다.</p>
+<ul>
+<li>설정의 “모든 로컬 데이터 삭제”를 실행하면 앱 안의 목표, 사진, 예상 시간 설정 및 행동 기록이 삭제됩니다.</li>
+<li>앱을 제거하면 Android 정책에 따라 앱 전용 데이터가 삭제됩니다.</li>
+<li>이용자가 외부로 내보낸 백업 파일은 앱에서 삭제할 수 없으므로 이용자가 저장 위치에서 직접 삭제해야 합니다.</li>
+</ul>
+<p>계정이나 서버 저장 데이터가 없으므로 별도의 계정 삭제 요청 절차는 없습니다.</p>
+<h2>7. 보안</h2>
+<p>앱은 Android 앱 샌드박스와 기기의 잠금·암호화 기능을 이용해 로컬 데이터를 보호합니다. 앱 데이터에는 별도의 앱 수준 암호화를 적용하지 않습니다. 기기 분실이나 잠금 해제 상태의 제3자 접근을 막기 위해 화면 잠금과 최신 운영체제 사용을 권장합니다.</p>
+<h2>8. 예상 시간 및 건강 관련 안내</h2>
+<p>문답 입력과 계산 결과는 기기 밖으로 전송되지 않습니다. 앱의 예상 시간은 단순한 성찰용 참고값이며 실제 수명을 예측하지 않습니다. 앱은 의료기기가 아니고 어떠한 질환도 진단, 치료, 치유 또는 예방하지 않으며 의료 또는 건강 조언을 제공하지 않습니다.</p>
+<h2>9. 아동</h2>
+<p>앱은 만 18세 이상을 대상으로 하며 아동을 대상으로 설계되지 않았습니다. 운영자는 앱을 통해 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+<h2>10. 외부 링크</h2>
+<p>설정의 개인정보처리방침 및 이용약관 링크를 누르면 외부 웹 브라우저가 열릴 수 있습니다. 외부 브라우저와 웹사이트의 처리는 각 제공자의 정책을 따르며 앱은 브라우저 이용 내역을 관찰하거나 수집하지 않습니다.</p>
+<h2>11. 변경</h2>
+<p>기능 또는 정보 처리 방식이 바뀌면 본 처리방침과 Play Store 데이터 보안 정보를 실제 동작에 맞게 수정하고 시행일을 갱신합니다. 서버 동기화, 광고, 분석, 결제 또는 계정 기능을 추가하는 경우 해당 기능을 사용하기 전에 필요한 고지와 동의를 제공합니다.</p>
+<h2>12. 문의</h2>
+<p>개인정보 처리에 관한 문의: fireway365@gmail.com</p>
+<h2>13. 언어</h2>
+<p>본 처리방침의 한국어본이 원문이며 다른 언어본은 이용자의 이해를 돕기 위한 번역입니다. 번역본과 한국어본이 다른 경우 관련 법령이 허용하는 범위에서 한국어본을 우선합니다. 이 조항은 적용 법령에 따라 이용자에게 보장되는 개인정보 보호 권리를 제한하지 않습니다.</p></article>
+<article class="legal-document" data-document="privacy" data-language="en" lang="en" hidden><h2>Limited (DeathClock) Privacy Policy</h2>
+<p class="meta">Last updated: August 10, 2026</p>
+<p class="meta">Effective date: August 10, 2026</p>
+<p class="meta">Version: 1.2</p>
+<p class="meta">Operator: fireway365</p>
+<p class="meta">Contact: fireway365@gmail.com</p>
+<h2>1. Overview</h2>
+<p>Limited (project name DeathClock, the “App”) is a private reflection tool that visualizes finite time and user-chosen goal deadlines and stores focus and action records on the device.</p>
+<h2>2. No account or server collection</h2>
+<p>The App does not provide registration, login, or user accounts. The operator does not collect personal information or user-created content through an operator-controlled server and does not share such data with third parties.</p>
+<p>The App does not include advertising, usage analytics, crash reporting, cloud sync, or in-app purchase SDKs. Android automatic backup and remote OTA updates are disabled.</p>
+<h2>3. Information processed only on your device</h2>
+<p>When you choose to use the relevant features, the App may process the following locally:</p>
+<ul>
+<li>Birth date, country baseline, gender, height, and weight</li>
+<li>Selected answers about smoking, exercise, alcohol, and sleep</li>
+<li>A reflection-only time estimate and its visibility setting</li>
+<li>Goal title, future vision, current and desired state, target date, and category</li>
+<li>Goal photos that you explicitly select through the system photo picker</li>
+<li>Focus duration, action status, notes, and timestamps</li>
+<li>Home-screen widget configuration</li>
+<li>Language, selected primary goal, and other preferences</li>
+</ul>
+<p>This information is stored in a local SQLite database, app-private files, and local preferences. The operator cannot access it.</p>
+<h2>4. Photo access</h2>
+<p>The App opens the Android system photo picker only when you choose a goal image. It accesses only the image you select and does not request camera, microphone, or broad photo-library access. The selected image is copied into the App&#39;s private storage.</p>
+<h2>5. Backup export and import</h2>
+<p>When you manually choose “Export backup,” the App creates a JSON file in its cache and opens the Android share sheet. The file may contain goals, records, settings, and photo data and is not separately encrypted.</p>
+<p>You choose the receiving app, drive, email service, or storage location. Processing by that external service is governed by its own terms and privacy policy. The operator does not receive the destination or file contents. Import reads a JSON file that you select and restores it locally.</p>
+<h2>6. Retention and deletion</h2>
+<p>Data remains on your device until you delete it.</p>
+<ul>
+<li>“Delete all local data” in Settings removes goals, photos, estimate settings, and action records from the App.</li>
+<li>Uninstalling the App removes app-private data under Android&#39;s platform rules.</li>
+<li>Exported backup files must be deleted separately from the location where you saved them.</li>
+</ul>
+<p>There is no separate account-deletion process because the App has no accounts or server-stored user data.</p>
+<h2>7. Security</h2>
+<p>The App relies on Android&#39;s application sandbox and your device&#39;s lock and encryption features. The App does not apply separate application-level encryption to its local database or exported backup file. We recommend using a secure screen lock and a current operating system.</p>
+<h2>8. Time estimate and health notice</h2>
+<p>Questionnaire inputs and results are not transmitted off the device. The estimate is a simple reflection value and cannot predict your actual lifespan. The App is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not provide medical or health advice.</p>
+<h2>9. Children</h2>
+<p>The App is intended for users aged 18 and older and is not designed for children. The operator does not knowingly collect children&#39;s personal information through the App.</p>
+<h2>10. External links</h2>
+<p>Privacy-policy and terms links in Settings may open an external browser. That browser and website operate under their own policies. The App does not observe or collect your browser activity.</p>
+<h2>11. Changes</h2>
+<p>If the App&#39;s features or data practices change, this policy and the Google Play Data safety declaration will be updated to match the actual behavior. New account, sync, advertising, analytics, or payment features will receive any required notice and consent before use.</p>
+<h2>12. Contact</h2>
+<p>Privacy questions: fireway365@gmail.com</p>
+<h2>13. Language</h2>
+<p>The Korean version of this policy is the original. Other language versions are provided to help users understand it. If a translation differs from the Korean version, the Korean version controls to the extent permitted by applicable law. This section does not limit any privacy rights that cannot be waived under applicable law.</p></article>
+<article class="legal-document" data-document="privacy" data-language="ja" lang="ja-JP" hidden><h2>有限（DeathClock）プライバシーポリシー</h2>
+<p class="meta">最終更新日：2026年8月10日</p>
+<p class="meta">施行日：2026年8月10日</p>
+<p class="meta">バージョン：1.2</p>
+<p class="meta">運営者：fireway365</p>
+<p class="meta">お問い合わせ：fireway365@gmail.com</p>
+<h2>1. 概要</h2>
+<p>有限（プロジェクト名：DeathClock、以下「本アプリ」）は、人生の有限性とユーザーが設定した目標日までの時間を可視化し、集中および行動の記録を端末内に保存する個人向けの振り返りツールです。本ポリシーでは、本アプリが情報へアクセスし、処理する方法を説明します。</p>
+<h2>2. アカウントおよびサーバー収集</h2>
+<p>本アプリは、会員登録、ログイン、ユーザーアカウントを提供しません。運営者は、本アプリを通じて個人情報またはユーザー作成データを運営者のサーバーに収集せず、第三者と共有しません。</p>
+<p>本アプリには、広告、利用状況分析、クラッシュレポート、クラウド同期、アプリ内課金のSDKは含まれていません。Androidの自動バックアップおよびリモートOTAアップデートも無効になっています。</p>
+<h2>3. 端末内のみで処理される情報</h2>
+<p>ユーザーが該当機能を利用した場合、次の情報が端末内で処理されることがあります。</p>
+<ul>
+<li>生年月日、国別基準、性別、身長、体重</li>
+<li>喫煙、運動、飲酒、睡眠に関する選択回答</li>
+<li>入力内容から算出される振り返り用の推定時間と表示設定</li>
+<li>目標名、未来像、現在の状態、望む状態、目標日、カテゴリー</li>
+<li>システムの写真選択画面でユーザーが明示的に選択した目標写真</li>
+<li>集中時間、行動の有無、行動メモ、記録日時</li>
+<li>ホーム画面ウィジェットに表示する目標または人生の基準日設定</li>
+<li>アプリの言語、代表目標、その他の設定</li>
+</ul>
+<p>これらはローカルのSQLiteデータベース、アプリ専用ファイル領域、ローカル設定領域に保存されます。運営者はこれらの情報にアクセスできません。</p>
+<h2>4. 写真へのアクセス</h2>
+<p>本アプリは、ユーザーが目標画像を設定するときにのみAndroidのシステム写真選択画面を開きます。ユーザーが選択した画像だけにアクセスし、カメラ、マイク、または写真ライブラリ全体への広範なアクセス権限を要求しません。選択された画像はアプリ専用領域へコピーされ、端末内に保存されます。</p>
+<h2>5. バックアップのエクスポートとインポート</h2>
+<p>ユーザーが設定で「バックアップをエクスポート」を手動で実行すると、本アプリはキャッシュ領域にJSONファイルを作成し、Androidの共有シートを開きます。このファイルには目標、記録、設定、写真データが含まれることがあり、別途暗号化されません。</p>
+<p>送信先のアプリ、クラウドドライブ、メールサービス、保存場所はユーザー自身が選択します。外部サービスでの処理には、そのサービスの利用規約とプライバシーポリシーが適用されます。運営者は送信先やファイルの内容を受け取りません。インポートでは、ユーザーが選択したJSONファイルを端末内で読み取り、ローカルデータを復元します。</p>
+<p>共有端末や信頼できないアプリへバックアップを送らず、必要に応じて安全な保存場所を使用してください。</p>
+<h2>6. 保存期間および削除</h2>
+<p>データはユーザーが削除するまで端末内に保存されます。</p>
+<ul>
+<li>設定の「すべてのローカルデータを削除」を実行すると、目標、写真、推定時間の設定、行動記録が本アプリから削除されます。</li>
+<li>本アプリをアンインストールすると、Androidの仕様に従ってアプリ専用データが削除されます。</li>
+<li>外部へエクスポートしたバックアップファイルは、保存先からユーザー自身が削除する必要があります。</li>
+</ul>
+<p>アカウントおよびサーバー保存データがないため、別途のアカウント削除手続きはありません。</p>
+<h2>7. セキュリティ</h2>
+<p>本アプリは、Androidのアプリサンドボックスと端末のロック・暗号化機能を利用してローカルデータを保護します。ローカルデータベースおよびエクスポートされたバックアップファイルには、アプリ独自の追加暗号化を適用していません。安全な画面ロックと最新のOSを使用することを推奨します。</p>
+<h2>8. 推定時間および健康に関する注意</h2>
+<p>質問への回答と計算結果は端末外へ送信されません。推定時間は振り返りのための単純な参考値であり、実際の寿命を予測するものではありません。本アプリは医療機器ではなく、疾病の診断、治療、治癒または予防を行わず、医療・健康上の助言を提供しません。</p>
+<h2>9. 子ども</h2>
+<p>本アプリは18歳以上を対象としており、子ども向けに設計されていません。運営者は本アプリを通じて子どもの個人情報を故意に収集しません。</p>
+<h2>10. 外部リンク</h2>
+<p>設定内のプライバシーポリシーおよび利用規約へのリンクは外部ブラウザを開くことがあります。外部ブラウザおよびウェブサイトには各提供者のポリシーが適用され、本アプリはブラウザの利用履歴を監視または収集しません。</p>
+<h2>11. 変更</h2>
+<p>本アプリの機能またはデータ処理方法が変わった場合、本ポリシーとGoogle Playのデータセーフティ申告を実際の動作に合わせて更新し、施行日を変更します。アカウント、同期、広告、分析、決済機能を追加する場合は、利用前に必要な通知と同意を提供します。</p>
+<h2>12. お問い合わせ</h2>
+<p>個人情報の取扱いに関するお問い合わせ：fireway365@gmail.com</p>
+<h2>13. 言語</h2>
+<p>本ポリシーの原文は韓国語です。他言語版はユーザーの理解を助けるための翻訳です。翻訳と韓国語版が異なる場合、適用法で認められる範囲で韓国語版が優先されます。本条は、適用法上放棄できないプライバシーの権利を制限するものではありません。</p></article>
+<article class="legal-document" data-document="privacy" data-language="zh-CN" lang="zh-CN" hidden><h2>有限（DeathClock）隐私政策</h2>
+<p class="meta">最后更新日期：2026年8月10日</p>
+<p class="meta">生效日期：2026年8月10日</p>
+<p class="meta">版本：1.2</p>
+<p class="meta">运营者：fireway365</p>
+<p class="meta">联系方式：fireway365@gmail.com</p>
+<h2>1. 概述</h2>
+<p>有限（项目名称：DeathClock，以下简称“本应用”）是一款个人反思工具，用于呈现生命的有限性及用户自行设定的目标期限，并将专注与行动记录保存在设备中。本政策说明本应用访问和处理信息的方式。</p>
+<h2>2. 账号与服务器收集</h2>
+<p>本应用不提供注册、登录或用户账号。运营者不会通过本应用将个人信息或用户创建的数据收集到运营者控制的服务器，也不会向第三方共享这些数据。</p>
+<p>本应用不包含广告、使用情况分析、崩溃报告、云同步或应用内购买SDK。Android自动备份和远程OTA更新也已停用。</p>
+<h2>3. 仅在设备中处理的信息</h2>
+<p>当用户选择使用相应功能时，本应用可能在设备本地处理以下信息：</p>
+<ul>
+<li>出生日期、国家基准、性别、身高和体重</li>
+<li>有关吸烟、运动、饮酒和睡眠的选择答案</li>
+<li>根据上述输入计算的反思用途时间估计及其显示设置</li>
+<li>目标标题、未来愿景、当前状态、期望状态、目标日期和类别</li>
+<li>用户通过系统照片选择器明确选择的目标照片</li>
+<li>专注时长、是否行动、行动备注和记录时间</li>
+<li>主屏幕小组件中显示的目标或生命基准日期设置</li>
+<li>应用语言、主要目标及其他偏好设置</li>
+</ul>
+<p>这些信息保存在本地SQLite数据库、应用专用文件区域和本地设置存储中。运营者无法访问这些信息。</p>
+<h2>4. 照片访问</h2>
+<p>本应用仅在用户设置目标图片时打开Android系统照片选择器。应用只访问用户选择的图片，不会请求相机、麦克风或整个照片库的广泛访问权限。所选图片会复制到应用专用区域并保存在设备中。</p>
+<h2>5. 备份导出与导入</h2>
+<p>当用户在设置中手动选择“导出备份”时，本应用会在缓存区域创建JSON文件并打开Android分享面板。该文件可能包含目标、记录、设置和照片数据，且不会另行加密。</p>
+<p>接收应用、云盘、电子邮件服务或保存位置由用户自行选择。外部服务的处理受其自身条款和隐私政策约束。运营者不会收到发送目的地或文件内容。导入功能会读取用户选择的JSON文件，并在设备本地恢复数据。</p>
+<p>请勿将备份发送到公用设备或不受信任的应用，并在必要时使用安全的存储位置。</p>
+<h2>6. 保留与删除</h2>
+<p>数据会保存在设备中，直至用户将其删除。</p>
+<ul>
+<li>在设置中选择“删除所有本地数据”会从本应用中删除目标、照片、时间估计设置和行动记录。</li>
+<li>卸载本应用后，应用专用数据会依据Android平台规则被删除。</li>
+<li>已导出的备份文件需要用户从其保存位置另行删除。</li>
+</ul>
+<p>由于本应用没有账号或服务器存储的用户数据，因此不设单独的账号删除流程。</p>
+<h2>7. 安全</h2>
+<p>本应用依靠Android应用沙箱及设备的锁定和加密功能保护本地数据。本地数据库和已导出的备份文件未采用额外的应用级加密。我们建议使用安全的屏幕锁并保持操作系统为最新版本。</p>
+<h2>8. 时间估计与健康说明</h2>
+<p>问卷输入和计算结果不会传输到设备之外。时间估计只是用于反思的简单参考值，无法预测实际寿命。本应用不是医疗器械，不会诊断、治疗、治愈或预防任何疾病，也不提供医疗或健康建议。</p>
+<h2>9. 未成年人</h2>
+<p>本应用面向18岁及以上用户，并非为儿童设计。运营者不会通过本应用故意收集儿童的个人信息。</p>
+<h2>10. 外部链接</h2>
+<p>设置中的隐私政策和使用条款链接可能会打开外部浏览器。外部浏览器和网站受各自提供者的政策约束。本应用不会观察或收集用户的浏览活动。</p>
+<h2>11. 变更</h2>
+<p>如果本应用功能或数据处理方式发生变化，我们会更新本政策及Google Play数据安全声明，使其与实际行为保持一致，并更新生效日期。新增账号、同步、广告、分析或支付功能时，我们将在使用前提供法律要求的通知并取得必要同意。</p>
+<h2>12. 联系方式</h2>
+<p>隐私相关问题：fireway365@gmail.com</p>
+<h2>13. 语言</h2>
+<p>本政策的韩文版本为原文，其他语言版本仅为便于用户理解而提供。如译文与韩文版本存在差异，在适用法律允许的范围内以韩文版本为准。本条不限制适用法律规定的任何不可放弃的隐私权利。</p></article>
+<article class="legal-document" data-document="privacy" data-language="zh-TW" lang="zh-TW" hidden><h2>有限（DeathClock）隱私權政策</h2>
+<p class="meta">最後更新日期：2026年8月10日</p>
+<p class="meta">生效日期：2026年8月10日</p>
+<p class="meta">版本：1.2</p>
+<p class="meta">營運者：fireway365</p>
+<p class="meta">聯絡方式：fireway365@gmail.com</p>
+<h2>1. 概述</h2>
+<p>有限（專案名稱：DeathClock，以下稱「本應用程式」）是一款個人反思工具，用於呈現生命的有限性與使用者自行設定的目標期限，並將專注及行動紀錄保存在裝置中。本政策說明本應用程式存取與處理資訊的方式。</p>
+<h2>2. 帳號與伺服器蒐集</h2>
+<p>本應用程式不提供註冊、登入或使用者帳號。營運者不會透過本應用程式將個人資料或使用者建立的資料蒐集至營運者控制的伺服器，也不會與第三方分享這些資料。</p>
+<p>本應用程式不包含廣告、使用情形分析、當機回報、雲端同步或應用程式內購買SDK。Android自動備份與遠端OTA更新亦已停用。</p>
+<h2>3. 僅在裝置中處理的資訊</h2>
+<p>當使用者選擇使用相關功能時，本應用程式可能在裝置本機處理以下資訊：</p>
+<ul>
+<li>出生日期、國家基準、性別、身高與體重</li>
+<li>關於吸菸、運動、飲酒與睡眠的選擇答案</li>
+<li>依上述輸入計算的反思用途時間估計及其顯示設定</li>
+<li>目標標題、未來願景、目前狀態、期望狀態、目標日期與類別</li>
+<li>使用者透過系統照片選擇器明確選擇的目標照片</li>
+<li>專注時間、是否行動、行動備註與紀錄時間</li>
+<li>主畫面小工具中顯示的目標或生命基準日期設定</li>
+<li>應用程式語言、主要目標及其他偏好設定</li>
+</ul>
+<p>這些資訊儲存在本機SQLite資料庫、應用程式專用檔案區域與本機設定儲存空間中。營運者無法存取這些資訊。</p>
+<h2>4. 照片存取</h2>
+<p>本應用程式僅在使用者設定目標圖片時開啟Android系統照片選擇器。應用程式只會存取使用者選擇的圖片，不會要求相機、麥克風或整個照片圖庫的廣泛存取權限。所選圖片會複製到應用程式專用區域並保存在裝置中。</p>
+<h2>5. 備份匯出與匯入</h2>
+<p>當使用者在設定中手動選擇「匯出備份」時，本應用程式會在快取區域建立JSON檔案並開啟Android分享面板。該檔案可能包含目標、紀錄、設定與照片資料，且不會另外加密。</p>
+<p>接收的應用程式、雲端硬碟、電子郵件服務或儲存位置由使用者自行選擇。外部服務的處理受其自身條款與隱私權政策約束。營運者不會收到傳送目的地或檔案內容。匯入功能會讀取使用者選擇的JSON檔案，並在裝置本機還原資料。</p>
+<p>請勿將備份傳送至公用裝置或不受信任的應用程式，並在需要時使用安全的儲存位置。</p>
+<h2>6. 保存與刪除</h2>
+<p>資料會保存在裝置中，直到使用者將其刪除。</p>
+<ul>
+<li>在設定中選擇「刪除所有本機資料」會從本應用程式中刪除目標、照片、時間估計設定與行動紀錄。</li>
+<li>解除安裝本應用程式後，應用程式專用資料會依Android平台規則刪除。</li>
+<li>已匯出的備份檔案必須由使用者從其儲存位置另外刪除。</li>
+</ul>
+<p>由於本應用程式沒有帳號或儲存在伺服器上的使用者資料，因此沒有另外的帳號刪除程序。</p>
+<h2>7. 安全</h2>
+<p>本應用程式依靠Android應用程式沙箱及裝置的鎖定與加密功能保護本機資料。本機資料庫與已匯出的備份檔案未套用額外的應用程式層級加密。我們建議使用安全的螢幕鎖並保持作業系統為最新版本。</p>
+<h2>8. 時間估計與健康說明</h2>
+<p>問卷輸入與計算結果不會傳送至裝置之外。時間估計只是供反思使用的簡單參考值，無法預測實際壽命。本應用程式不是醫療器材，不會診斷、治療、治癒或預防任何疾病，也不提供醫療或健康建議。</p>
+<h2>9. 兒童</h2>
+<p>本應用程式適用於18歲以上使用者，並非為兒童設計。營運者不會透過本應用程式故意蒐集兒童的個人資料。</p>
+<h2>10. 外部連結</h2>
+<p>設定中的隱私權政策與使用條款連結可能會開啟外部瀏覽器。外部瀏覽器與網站受各自提供者的政策約束。本應用程式不會觀察或蒐集使用者的瀏覽活動。</p>
+<h2>11. 變更</h2>
+<p>如果本應用程式功能或資料處理方式有所變更，我們會更新本政策與Google Play資料安全聲明，使其與實際行為一致，並更新生效日期。新增帳號、同步、廣告、分析或付款功能時，我們會在使用前提供法律要求的通知並取得必要同意。</p>
+<h2>12. 聯絡方式</h2>
+<p>隱私權相關問題：fireway365@gmail.com</p>
+<h2>13. 語言</h2>
+<p>本政策的韓文版本為原文，其他語言版本僅為協助使用者理解而提供。如譯文與韓文版本不同，在適用法律允許的範圍內以韓文版本為準。本條不限制適用法律所保障的任何不可放棄之隱私權利。</p></article>
+<article class="legal-document" data-document="privacy" data-language="es" lang="es" hidden><h2>Política de privacidad de Limited (DeathClock)</h2>
+<p class="meta">Última actualización: 10 de agosto de 2026</p>
+<p class="meta">Fecha de entrada en vigor: 10 de agosto de 2026</p>
+<p class="meta">Versión: 1.2</p>
+<p class="meta">Operador: fireway365</p>
+<p class="meta">Contacto: fireway365@gmail.com</p>
+<h2>1. Descripción general</h2>
+<p>Limited (nombre del proyecto: DeathClock, la «Aplicación») es una herramienta personal de reflexión que visualiza el carácter finito de la vida y los plazos de las metas elegidas por el usuario, y guarda en el dispositivo los registros de concentración y acciones. Esta política explica cómo la Aplicación accede a la información y la trata.</p>
+<h2>2. Sin cuenta ni recopilación en servidores</h2>
+<p>La Aplicación no ofrece registro, inicio de sesión ni cuentas de usuario. El operador no recopila información personal ni contenido creado por el usuario en servidores bajo su control, ni comparte esos datos con terceros.</p>
+<p>La Aplicación no incluye publicidad, análisis de uso, informes de fallos, sincronización en la nube ni SDK de compras dentro de la aplicación. También están desactivadas la copia de seguridad automática de Android y las actualizaciones OTA remotas.</p>
+<h2>3. Información tratada únicamente en el dispositivo</h2>
+<p>Cuando el usuario decide utilizar las funciones correspondientes, la Aplicación puede tratar localmente:</p>
+<ul>
+<li>Fecha de nacimiento, referencia del país, género, altura y peso</li>
+<li>Respuestas seleccionadas sobre tabaco, ejercicio, alcohol y sueño</li>
+<li>Una estimación temporal con fines de reflexión y su ajuste de visibilidad</li>
+<li>Título de la meta, visión futura, estado actual y deseado, fecha objetivo y categoría</li>
+<li>Fotografías de metas elegidas expresamente mediante el selector de fotos del sistema</li>
+<li>Duración de la concentración, estado de la acción, notas y marcas de tiempo</li>
+<li>Configuración de la meta o fecha de referencia vital mostrada en el widget de inicio</li>
+<li>Idioma, meta principal seleccionada y otras preferencias</li>
+</ul>
+<p>Esta información se guarda en una base de datos SQLite local, archivos privados de la Aplicación y preferencias locales. El operador no puede acceder a ella.</p>
+<h2>4. Acceso a fotografías</h2>
+<p>La Aplicación abre el selector de fotos del sistema Android únicamente cuando el usuario elige una imagen para una meta. Solo accede a la imagen seleccionada y no solicita acceso a la cámara, al micrófono ni acceso amplio a la fototeca. La imagen seleccionada se copia al almacenamiento privado de la Aplicación en el dispositivo.</p>
+<h2>5. Exportación e importación de copias de seguridad</h2>
+<p>Cuando el usuario selecciona manualmente «Exportar copia de seguridad», la Aplicación crea un archivo JSON en la caché y abre el panel para compartir de Android. El archivo puede contener metas, registros, ajustes y datos de fotografías, y no está cifrado de forma independiente.</p>
+<p>El usuario elige la aplicación receptora, unidad en la nube, servicio de correo o ubicación de almacenamiento. El tratamiento realizado por ese servicio externo se rige por sus propios términos y política de privacidad. El operador no recibe el destino ni el contenido del archivo. La importación lee en el dispositivo un archivo JSON seleccionado por el usuario y restaura los datos localmente.</p>
+<p>No envíe copias de seguridad a dispositivos públicos o aplicaciones que no sean de confianza y utilice un almacenamiento seguro cuando sea necesario.</p>
+<h2>6. Conservación y eliminación</h2>
+<p>Los datos permanecen en el dispositivo hasta que el usuario los elimina.</p>
+<ul>
+<li>«Eliminar todos los datos locales» en Ajustes borra de la Aplicación las metas, fotografías, ajustes de la estimación temporal y registros de acciones.</li>
+<li>Al desinstalar la Aplicación se eliminan los datos privados de la aplicación conforme a las reglas de Android.</li>
+<li>Las copias de seguridad exportadas deben eliminarse por separado desde la ubicación donde se guardaron.</li>
+</ul>
+<p>No existe un proceso separado de eliminación de cuenta porque la Aplicación no tiene cuentas ni datos de usuario almacenados en servidores.</p>
+<h2>7. Seguridad</h2>
+<p>La Aplicación utiliza el entorno aislado de aplicaciones de Android y las funciones de bloqueo y cifrado del dispositivo para proteger los datos locales. No aplica un cifrado adicional propio de la Aplicación a la base de datos local ni a la copia de seguridad exportada. Recomendamos utilizar un bloqueo de pantalla seguro y mantener actualizado el sistema operativo.</p>
+<h2>8. Estimación temporal y aviso de salud</h2>
+<p>Las respuestas del cuestionario y sus resultados no se transmiten fuera del dispositivo. La estimación es una referencia sencilla para la reflexión y no puede predecir la duración real de la vida. La Aplicación no es un dispositivo médico y no diagnostica, trata, cura ni previene enfermedades. Tampoco ofrece asesoramiento médico o de salud.</p>
+<h2>9. Menores</h2>
+<p>La Aplicación está destinada a personas mayores de 18 años y no está diseñada para niños. El operador no recopila deliberadamente información personal de menores mediante la Aplicación.</p>
+<h2>10. Enlaces externos</h2>
+<p>Los enlaces a la política de privacidad y a los términos de uso incluidos en Ajustes pueden abrir un navegador externo. Dicho navegador y sitio web se rigen por las políticas de sus proveedores. La Aplicación no observa ni recopila la actividad de navegación del usuario.</p>
+<h2>11. Cambios</h2>
+<p>Si cambian las funciones o las prácticas de datos de la Aplicación, actualizaremos esta política y la declaración de Seguridad de los datos de Google Play para reflejar el funcionamiento real, y cambiaremos la fecha de entrada en vigor. Cualquier nueva función de cuenta, sincronización, publicidad, análisis o pago incluirá los avisos y consentimientos exigidos antes de su uso.</p>
+<h2>12. Contacto</h2>
+<p>Consultas sobre privacidad: fireway365@gmail.com</p>
+<h2>13. Idioma</h2>
+<p>La versión coreana de esta política es el texto original. Las demás versiones se facilitan para ayudar a los usuarios a comprenderla. Si una traducción difiere de la versión coreana, prevalecerá esta última en la medida permitida por la legislación aplicable. Esta cláusula no limita ningún derecho de privacidad que no pueda ser objeto de renuncia conforme a la ley aplicable.</p></article>
+<article class="legal-document" data-document="terms" data-language="ko" lang="ko-KR" hidden><h2>유한(DeathClock) 서비스 이용약관</h2>
+<p class="meta">최종 업데이트 및 시행일: 2026-08-10</p>
+<p class="meta">버전: 1.2</p>
+<p class="meta">운영자: fireway365</p>
+<p class="meta">문의: fireway365@gmail.com</p>
+<h2>제1조 목적</h2>
+<p>본 약관은 운영자가 제공하는 유한(프로젝트명 DeathClock, 이하 “앱”)의 이용 조건과 운영자 및 이용자의 권리·책임을 정합니다.</p>
+<h2>제2조 서비스</h2>
+<p>앱은 다음과 같은 로컬 기능을 제공합니다.</p>
+<ul>
+<li>사용자 입력을 이용한 성찰용 예상 시간과 초 단위 카운트다운</li>
+<li>목표, 목표 이미지, 현재·원하는 상태 및 목표일 관리</li>
+<li>집중 타이머와 행동의 증거 기록·편집</li>
+<li>기간별 행동 흔적 및 목표별 집계</li>
+<li>Android 홈 화면 위젯</li>
+<li>JSON 형식의 로컬 백업 내보내기와 가져오기</li>
+</ul>
+<p>앱은 현재 계정, 클라우드 동기화, 광고, 유료 구독 또는 온라인 커뮤니티 기능을 제공하지 않습니다.</p>
+<h2>제3조 이용 조건</h2>
+<p>앱은 만 18세 이상을 대상으로 합니다. 이용자는 앱과 운영체제가 제공하는 안내를 확인하고 본인의 기기와 데이터를 적절히 관리해야 합니다.</p>
+<h2>제4조 예상 시간과 면책</h2>
+<p>앱의 예상 시간은 사용자가 입력한 생년월일, 국가, 성별, 키·몸무게 및 생활 습관 답변을 단순 계산식에 적용한 성찰용 참고값입니다. 실제 수명이나 건강 상태를 예측하지 않습니다.</p>
+<p>앱은 의료기기가 아니며 질환의 진단·치료·치유·예방 또는 의료·건강 조언을 제공하지 않습니다. 건강에 관한 판단은 자격 있는 전문가와 상의해야 합니다. 앱의 표현이나 카운트다운으로 인해 불편함을 느끼면 예상 시간 표시를 숨기거나 사용을 중단할 수 있습니다.</p>
+<h2>제5조 이용자 콘텐츠</h2>
+<p>목표, 사진, 메모 등 이용자가 입력하거나 선택한 콘텐츠의 권리와 책임은 이용자에게 있습니다. 이용자는 타인의 저작권, 초상권, 개인정보 또는 기타 권리를 침해하는 콘텐츠를 사용해서는 안 됩니다.</p>
+<p>앱은 이용자 콘텐츠를 운영자 서버에 업로드하지 않습니다.</p>
+<h2>제6조 데이터와 백업</h2>
+<p>앱 데이터는 기기에만 저장됩니다. 기기 분실, 고장, 운영체제 초기화, 앱 삭제 또는 이용자의 삭제 동작으로 데이터가 사라질 수 있습니다. 중요한 데이터는 이용자가 백업 내보내기로 별도 보관해야 합니다.</p>
+<p>백업 JSON은 별도로 암호화되지 않을 수 있으므로 이용자는 안전한 위치와 신뢰할 수 있는 외부 앱을 선택해야 합니다. 외부 서비스에서 발생하는 처리와 손실에는 해당 서비스의 약관이 적용됩니다.</p>
+<h2>제7조 금지 행위</h2>
+<p>이용자는 법령 위반, 타인의 권리 침해, 앱의 역설계·변조·악성 배포, 운영 방해 또는 허가 없는 상업적 재배포를 해서는 안 됩니다. 관련 법령이 명시적으로 허용하는 범위는 예외로 합니다.</p>
+<h2>제8조 서비스 변경 및 중단</h2>
+<p>운영자는 품질 개선, 보안, 법령 또는 운영상 필요에 따라 앱의 기능을 변경하거나 제공을 중단할 수 있습니다. 가능한 경우 앱 업데이트 또는 스토어 등록정보를 통해 중요한 변경을 알립니다.</p>
+<h2>제9조 보증 및 책임 제한</h2>
+<p>앱은 관련 법령이 허용하는 범위에서 현재 상태로 제공됩니다. 운영자는 목표 달성, 계산 결과의 정확성, 특정한 심리적·경제적·건강상 결과 또는 모든 기기에서의 무중단 작동을 보장하지 않습니다.</p>
+<p>운영자의 고의 또는 중대한 과실, 소비자 보호 법령상 제한할 수 없는 책임은 본 조의 제한에서 제외됩니다.</p>
+<h2>제10조 지식재산권</h2>
+<p>앱의 코드, 디자인, 상표 및 운영자가 제작한 콘텐츠의 권리는 운영자 또는 정당한 권리자에게 있습니다. 이용자가 작성한 목표·메모와 선택한 사진의 권리는 해당 이용자 또는 원 권리자에게 남습니다.</p>
+<h2>제11조 약관 변경</h2>
+<p>약관을 변경하는 경우 시행일과 변경 내용을 공개 문서에 표시합니다. 이용자가 변경에 동의하지 않으면 앱 사용을 중단하고 로컬 데이터를 삭제할 수 있습니다.</p>
+<h2>제12조 준거법 및 문의</h2>
+<p>본 약관은 대한민국 법률을 준거법으로 합니다. 분쟁은 관련 법령이 정한 절차와 관할에 따릅니다.</p>
+<p>문의: fireway365@gmail.com</p>
+<h2>제13조 언어</h2>
+<p>본 약관의 한국어본이 원문이며 다른 언어본은 이용자의 이해를 돕기 위한 번역입니다. 번역본과 한국어본이 다른 경우 관련 법령이 허용하는 범위에서 한국어본을 우선합니다. 이 조항은 적용 법령에 따라 이용자에게 보장되는 소비자 권리나 그 밖의 강행규정상 권리를 제한하지 않습니다.</p></article>
+<article class="legal-document" data-document="terms" data-language="en" lang="en" hidden><h2>Limited (DeathClock) Terms of Use</h2>
+<p class="meta">Last updated and effective: August 10, 2026</p>
+<p class="meta">Version: 1.2</p>
+<p class="meta">Operator: fireway365</p>
+<p class="meta">Contact: fireway365@gmail.com</p>
+<h2>Article 1. Purpose</h2>
+<p>These Terms govern the use of Limited (project name DeathClock, the “App”) and the rights and responsibilities of the operator and users.</p>
+<h2>Article 2. Service</h2>
+<p>The App provides the following local features:</p>
+<ul>
+<li>A reflection-only time estimate and a countdown updated in seconds using user input</li>
+<li>Management of goals, goal images, current and desired states, and target dates</li>
+<li>A focus timer and action-evidence records that users can create and edit</li>
+<li>Time-based action history and totals by goal</li>
+<li>An Android home-screen widget</li>
+<li>Export and import of local backups in JSON format</li>
+</ul>
+<p>The App currently does not provide accounts, cloud synchronization, advertising, paid subscriptions, or online community features.</p>
+<h2>Article 3. Eligibility and use</h2>
+<p>The App is intended for users aged 18 and older. Users must review the guidance provided by the App and operating system and are responsible for appropriately managing their device and data.</p>
+<h2>Article 4. Time estimate and disclaimer</h2>
+<p>The App&#39;s time estimate is a reflection-only reference generated by applying a simple calculation to the user&#39;s birth date, country, gender, height, weight, and lifestyle answers. It does not predict actual lifespan or health status.</p>
+<p>The App is not a medical device and does not diagnose, treat, cure, or prevent any disease or provide medical or health advice. Health decisions should be discussed with a qualified professional. A user who feels uncomfortable with the App&#39;s wording or countdown may hide the time estimate or stop using the App.</p>
+<h2>Article 5. User content</h2>
+<p>Users retain the rights to and responsibility for goals, photographs, notes, and other content they enter or select. Users must not use content that infringes another person&#39;s copyright, portrait or publicity rights, privacy, or other rights.</p>
+<p>The App does not upload user content to the operator&#39;s server.</p>
+<h2>Article 6. Data and backups</h2>
+<p>App data is stored only on the device. Data may be lost if the device is lost or damaged, the operating system is reset, the App is uninstalled, or the user deletes it. Users should separately preserve important data using the backup export feature.</p>
+<p>Backup JSON files may not be separately encrypted. Users must choose a secure location and trustworthy external application. The external service&#39;s terms govern processing or loss that occurs within that service.</p>
+<h2>Article 7. Prohibited conduct</h2>
+<p>Users must not violate applicable law, infringe another person&#39;s rights, reverse engineer or tamper with the App, distribute malicious versions, interfere with operation, or commercially redistribute the App without permission. This restriction does not apply where applicable law expressly permits the conduct.</p>
+<h2>Article 8. Changes and discontinuation</h2>
+<p>The operator may change or discontinue App features for quality improvement, security, legal, or operational reasons. Where practicable, material changes will be announced through an App update or store listing.</p>
+<h2>Article 9. Disclaimer of warranties and limitation of liability</h2>
+<p>To the extent permitted by applicable law, the App is provided “as is.” The operator does not guarantee achievement of goals, accuracy of calculation results, any particular psychological, financial, or health outcome, or uninterrupted operation on every device.</p>
+<p>This limitation does not apply to the operator&#39;s willful misconduct or gross negligence or to liability that cannot be limited under consumer-protection law.</p>
+<h2>Article 10. Intellectual property</h2>
+<p>Rights in the App&#39;s code, design, trademarks, and operator-created content belong to the operator or their lawful owners. Rights in goals and notes written by users and photographs selected by users remain with the user or original rights holder.</p>
+<h2>Article 11. Changes to these Terms</h2>
+<p>When these Terms change, the effective date and material changes will be shown in the public document. A user who does not agree may stop using the App and delete local data.</p>
+<h2>Article 12. Governing law and contact</h2>
+<p>These Terms are governed by the laws of the Republic of Korea. Disputes are subject to the procedures and jurisdiction prescribed by applicable law.</p>
+<p>Contact: fireway365@gmail.com</p>
+<h2>Article 13. Language</h2>
+<p>The Korean version of these Terms is the original. Other language versions are provided to help users understand them. If a translation differs from the Korean version, the Korean version controls to the extent permitted by applicable law. This section does not limit consumer rights or other mandatory rights that cannot be waived under applicable law.</p></article>
+<article class="legal-document" data-document="terms" data-language="ja" lang="ja-JP" hidden><h2>有限（DeathClock）利用規約</h2>
+<p class="meta">最終更新日および施行日：2026年8月10日</p>
+<p class="meta">バージョン：1.2</p>
+<p class="meta">運営者：fireway365</p>
+<p class="meta">お問い合わせ：fireway365@gmail.com</p>
+<h2>第1条 目的</h2>
+<p>本規約は、運営者が提供する有限（プロジェクト名：DeathClock、以下「本アプリ」）の利用条件ならびに運営者とユーザーの権利および責任を定めます。</p>
+<h2>第2条 サービス</h2>
+<p>本アプリは、次のローカル機能を提供します。</p>
+<ul>
+<li>ユーザー入力を用いた振り返り用の推定時間と秒単位のカウントダウン</li>
+<li>目標、目標画像、現在・望む状態および目標日の管理</li>
+<li>集中タイマーと行動の証拠の記録・編集</li>
+<li>期間別の行動履歴および目標別の集計</li>
+<li>Androidホーム画面ウィジェット</li>
+<li>JSON形式によるローカルバックアップのエクスポートとインポート</li>
+</ul>
+<p>本アプリは現在、アカウント、クラウド同期、広告、有料サブスクリプション、オンラインコミュニティ機能を提供していません。</p>
+<h2>第3条 利用条件</h2>
+<p>本アプリは18歳以上を対象としています。ユーザーは本アプリおよびOSが提供する案内を確認し、自身の端末とデータを適切に管理する責任を負います。</p>
+<h2>第4条 推定時間および免責</h2>
+<p>本アプリの推定時間は、ユーザーが入力した生年月日、国、性別、身長、体重および生活習慣の回答を単純な計算式に適用した、振り返りのための参考値です。実際の寿命または健康状態を予測するものではありません。</p>
+<p>本アプリは医療機器ではなく、疾病の診断、治療、治癒もしくは予防、または医療・健康上の助言を提供しません。健康に関する判断は、資格を有する専門家に相談してください。本アプリの表現やカウントダウンに不快感を覚えた場合、推定時間を非表示にするか、利用を中止できます。</p>
+<h2>第5条 ユーザーコンテンツ</h2>
+<p>ユーザーが入力または選択した目標、写真、メモその他のコンテンツに関する権利と責任は、ユーザーに帰属します。ユーザーは、他者の著作権、肖像権、プライバシーその他の権利を侵害するコンテンツを使用してはなりません。</p>
+<p>本アプリはユーザーコンテンツを運営者のサーバーへアップロードしません。</p>
+<h2>第6条 データおよびバックアップ</h2>
+<p>アプリのデータは端末内にのみ保存されます。端末の紛失・故障、OSの初期化、本アプリの削除、またはユーザーによる削除操作により、データが失われる場合があります。重要なデータは、バックアップのエクスポート機能を利用してユーザー自身が別途保管してください。</p>
+<p>バックアップJSONは別途暗号化されない場合があります。ユーザーは安全な保存場所と信頼できる外部アプリを選択する必要があります。外部サービス内で生じた処理または損失には、そのサービスの規約が適用されます。</p>
+<h2>第7条 禁止事項</h2>
+<p>ユーザーは、法令違反、他者の権利侵害、本アプリのリバースエンジニアリング・改変・悪意ある配布、運営妨害、または許可のない商用再配布を行ってはなりません。ただし、適用法が明示的に認める範囲を除きます。</p>
+<h2>第8条 サービスの変更および終了</h2>
+<p>運営者は、品質改善、セキュリティ、法令上または運営上の必要に応じて、本アプリの機能を変更または提供を終了できるものとします。可能な場合、重要な変更はアプリのアップデートまたはストア掲載情報を通じてお知らせします。</p>
+<h2>第9条 保証および責任の制限</h2>
+<p>適用法で認められる範囲において、本アプリは現状有姿で提供されます。運営者は、目標の達成、計算結果の正確性、特定の心理的・経済的・健康上の結果、またはすべての端末での中断のない動作を保証しません。</p>
+<p>運営者の故意または重大な過失、ならびに消費者保護法令上制限できない責任には、本条の制限は適用されません。</p>
+<h2>第10条 知的財産権</h2>
+<p>本アプリのコード、デザイン、商標および運営者が作成したコンテンツに関する権利は、運営者または正当な権利者に帰属します。ユーザーが作成した目標・メモおよび選択した写真に関する権利は、ユーザーまたは原権利者に留保されます。</p>
+<h2>第11条 本規約の変更</h2>
+<p>本規約を変更する場合、施行日および重要な変更内容を公開文書に表示します。変更に同意しないユーザーは、本アプリの利用を中止し、ローカルデータを削除できます。</p>
+<h2>第12条 準拠法およびお問い合わせ</h2>
+<p>本規約は大韓民国の法律に準拠します。紛争は、適用法令が定める手続および管轄に従います。</p>
+<p>お問い合わせ：fireway365@gmail.com</p>
+<h2>第13条 言語</h2>
+<p>本規約の原文は韓国語です。他言語版はユーザーの理解を助けるための翻訳です。翻訳と韓国語版が異なる場合、適用法で認められる範囲で韓国語版が優先されます。本条は、適用法上放棄できない消費者の権利その他の強行法規上の権利を制限するものではありません。</p></article>
+<article class="legal-document" data-document="terms" data-language="zh-CN" lang="zh-CN" hidden><h2>有限（DeathClock）使用条款</h2>
+<p class="meta">最后更新及生效日期：2026年8月10日</p>
+<p class="meta">版本：1.2</p>
+<p class="meta">运营者：fireway365</p>
+<p class="meta">联系方式：fireway365@gmail.com</p>
+<h2>第一条 目的</h2>
+<p>本条款规定运营者提供的有限（项目名称：DeathClock，以下简称“本应用”）的使用条件，以及运营者与用户的权利和责任。</p>
+<h2>第二条 服务</h2>
+<p>本应用提供以下本地功能：</p>
+<ul>
+<li>根据用户输入生成仅供反思的时间估计和按秒更新的倒计时</li>
+<li>管理目标、目标图片、当前与期望状态以及目标日期</li>
+<li>专注计时器及行动证据的记录和编辑</li>
+<li>按时间段显示行动轨迹，并按目标汇总</li>
+<li>Android主屏幕小组件</li>
+<li>以JSON格式导出和导入本地备份</li>
+</ul>
+<p>本应用目前不提供账号、云同步、广告、付费订阅或在线社区功能。</p>
+<h2>第三条 使用条件</h2>
+<p>本应用面向18岁及以上用户。用户应查看本应用及操作系统提供的说明，并负责妥善管理自己的设备和数据。</p>
+<h2>第四条 时间估计与免责声明</h2>
+<p>本应用的时间估计是将用户输入的出生日期、国家、性别、身高、体重及生活习惯答案套用简单计算公式后生成的反思用途参考值。该结果不能预测实际寿命或健康状况。</p>
+<p>本应用不是医疗器械，不会诊断、治疗、治愈或预防任何疾病，也不提供医疗或健康建议。有关健康的决定应咨询具备资质的专业人士。若用户因本应用的措辞或倒计时感到不适，可以隐藏时间估计或停止使用本应用。</p>
+<h2>第五条 用户内容</h2>
+<p>用户对自己输入或选择的目标、照片、备注及其他内容享有相应权利并承担责任。用户不得使用侵犯他人著作权、肖像权、隐私权或其他权利的内容。</p>
+<p>本应用不会将用户内容上传到运营者的服务器。</p>
+<h2>第六条 数据与备份</h2>
+<p>应用数据仅保存在设备中。设备丢失或损坏、操作系统重置、卸载本应用或用户执行删除操作时，数据可能丢失。用户应使用备份导出功能另行保存重要数据。</p>
+<p>备份JSON文件可能不会另行加密。用户应选择安全的存储位置和可信的外部应用。外部服务中发生的处理或损失适用该服务自身的条款。</p>
+<h2>第七条 禁止行为</h2>
+<p>用户不得违反法律法规、侵犯他人权利、对本应用进行逆向工程或篡改、恶意分发、干扰运营，或未经许可进行商业再分发。适用法律明确允许的情形除外。</p>
+<h2>第八条 服务变更与终止</h2>
+<p>运营者可因质量改进、安全、法律或运营需要变更或停止提供本应用功能。在可行的情况下，重大变更会通过应用更新或商店信息予以通知。</p>
+<h2>第九条 保证与责任限制</h2>
+<p>在适用法律允许的范围内，本应用按“现状”提供。运营者不保证目标一定实现、计算结果完全准确、产生特定的心理、经济或健康结果，也不保证在所有设备上不间断运行。</p>
+<p>本条限制不适用于运营者的故意行为或重大过失，也不适用于消费者保护法律规定的不得限制的责任。</p>
+<h2>第十条 知识产权</h2>
+<p>本应用的代码、设计、商标及运营者创作的内容，其权利归运营者或合法权利人所有。用户编写的目标和备注及用户选择的照片，其权利仍归用户或原权利人所有。</p>
+<h2>第十一条 条款变更</h2>
+<p>本条款发生变更时，我们会在公开文件中注明生效日期及重大变更内容。不同意变更的用户可以停止使用本应用并删除本地数据。</p>
+<h2>第十二条 适用法律与联系方式</h2>
+<p>本条款适用大韩民国法律。争议按照适用法律规定的程序和管辖处理。</p>
+<p>联系方式：fireway365@gmail.com</p>
+<h2>第十三条 语言</h2>
+<p>本条款的韩文版本为原文，其他语言版本仅为便于用户理解而提供。如译文与韩文版本存在差异，在适用法律允许的范围内以韩文版本为准。本条不限制适用法律规定的任何不可放弃的消费者权利或其他强制性权利。</p></article>
+<article class="legal-document" data-document="terms" data-language="zh-TW" lang="zh-TW" hidden><h2>有限（DeathClock）使用條款</h2>
+<p class="meta">最後更新及生效日期：2026年8月10日</p>
+<p class="meta">版本：1.2</p>
+<p class="meta">營運者：fireway365</p>
+<p class="meta">聯絡方式：fireway365@gmail.com</p>
+<h2>第一條 目的</h2>
+<p>本條款規定營運者提供的有限（專案名稱：DeathClock，以下稱「本應用程式」）之使用條件，以及營運者與使用者的權利及責任。</p>
+<h2>第二條 服務</h2>
+<p>本應用程式提供以下本機功能：</p>
+<ul>
+<li>依使用者輸入產生僅供反思的時間估計與按秒更新的倒數計時</li>
+<li>管理目標、目標圖片、目前與期望狀態及目標日期</li>
+<li>專注計時器與行動證據的紀錄及編輯</li>
+<li>依期間顯示行動軌跡，並依目標彙總</li>
+<li>Android主畫面小工具</li>
+<li>以JSON格式匯出與匯入本機備份</li>
+</ul>
+<p>本應用程式目前不提供帳號、雲端同步、廣告、付費訂閱或線上社群功能。</p>
+<h2>第三條 使用條件</h2>
+<p>本應用程式適用於18歲以上使用者。使用者應查看本應用程式與作業系統提供的說明，並負責妥善管理自己的裝置與資料。</p>
+<h2>第四條 時間估計與免責聲明</h2>
+<p>本應用程式的時間估計，是將使用者輸入的出生日期、國家、性別、身高、體重及生活習慣答案套用簡單計算公式後產生的反思用途參考值。該結果無法預測實際壽命或健康狀況。</p>
+<p>本應用程式不是醫療器材，不會診斷、治療、治癒或預防任何疾病，也不提供醫療或健康建議。健康相關決定應諮詢具備資格的專業人士。若使用者因本應用程式的文字或倒數計時感到不適，可以隱藏時間估計或停止使用本應用程式。</p>
+<h2>第五條 使用者內容</h2>
+<p>使用者對自己輸入或選擇的目標、照片、備註及其他內容享有相關權利並承擔責任。使用者不得使用侵害他人著作權、肖像權、隱私權或其他權利的內容。</p>
+<p>本應用程式不會將使用者內容上傳至營運者的伺服器。</p>
+<h2>第六條 資料與備份</h2>
+<p>應用程式資料僅儲存在裝置中。裝置遺失或損壞、作業系統重設、解除安裝本應用程式或使用者執行刪除操作時，資料可能遺失。使用者應使用備份匯出功能另行保存重要資料。</p>
+<p>備份JSON檔案可能不會另外加密。使用者應選擇安全的儲存位置與可信任的外部應用程式。外部服務中發生的處理或損失，適用該服務本身的條款。</p>
+<h2>第七條 禁止行為</h2>
+<p>使用者不得違反法律、侵害他人權利、對本應用程式進行逆向工程或竄改、惡意散布、干擾營運，或未經許可進行商業再散布。適用法律明確允許的情形除外。</p>
+<h2>第八條 服務變更與終止</h2>
+<p>營運者得因品質改善、安全、法律或營運需要，變更或停止提供本應用程式功能。在可行情況下，重大變更會透過應用程式更新或商店資訊通知。</p>
+<h2>第九條 保證與責任限制</h2>
+<p>在適用法律允許的範圍內，本應用程式按「現狀」提供。營運者不保證目標一定達成、計算結果完全準確、產生特定的心理、經濟或健康結果，亦不保證在所有裝置上不間斷運作。</p>
+<p>本條限制不適用於營運者的故意行為或重大過失，也不適用於消費者保護法規定不得限制的責任。</p>
+<h2>第十條 智慧財產權</h2>
+<p>本應用程式的程式碼、設計、商標及營運者創作內容之權利，歸營運者或合法權利人所有。使用者撰寫的目標與備註及所選照片之權利，仍歸使用者或原權利人所有。</p>
+<h2>第十一條 條款變更</h2>
+<p>本條款變更時，我們會在公開文件中標示生效日期及重大變更內容。不同意變更的使用者可以停止使用本應用程式並刪除本機資料。</p>
+<h2>第十二條 準據法與聯絡方式</h2>
+<p>本條款以大韓民國法律為準據法。爭議依適用法律規定的程序與管轄處理。</p>
+<p>聯絡方式：fireway365@gmail.com</p>
+<h2>第十三條 語言</h2>
+<p>本條款的韓文版本為原文，其他語言版本僅為協助使用者理解而提供。如譯文與韓文版本不同，在適用法律允許的範圍內以韓文版本為準。本條不限制適用法律所保障的任何不可放棄之消費者權利或其他強制性權利。</p></article>
+<article class="legal-document" data-document="terms" data-language="es" lang="es" hidden><h2>Términos de uso de Limited (DeathClock)</h2>
+<p class="meta">Última actualización y entrada en vigor: 10 de agosto de 2026</p>
+<p class="meta">Versión: 1.2</p>
+<p class="meta">Operador: fireway365</p>
+<p class="meta">Contacto: fireway365@gmail.com</p>
+<h2>Artículo 1. Objeto</h2>
+<p>Estos Términos regulan el uso de Limited (nombre del proyecto: DeathClock, la «Aplicación») y los derechos y responsabilidades del operador y de los usuarios.</p>
+<h2>Artículo 2. Servicio</h2>
+<p>La Aplicación ofrece las siguientes funciones locales:</p>
+<ul>
+<li>Una estimación temporal con fines de reflexión y una cuenta atrás actualizada en segundos a partir de los datos del usuario</li>
+<li>Gestión de metas, imágenes de metas, estados actuales y deseados, y fechas objetivo</li>
+<li>Temporizador de concentración y registros editables de evidencias de acción</li>
+<li>Historial de acciones por períodos y totales por meta</li>
+<li>Widget para la pantalla de inicio de Android</li>
+<li>Exportación e importación de copias de seguridad locales en formato JSON</li>
+</ul>
+<p>Actualmente, la Aplicación no ofrece cuentas, sincronización en la nube, publicidad, suscripciones de pago ni funciones de comunidad en línea.</p>
+<h2>Artículo 3. Requisitos y uso</h2>
+<p>La Aplicación está destinada a personas mayores de 18 años. Los usuarios deben revisar las indicaciones de la Aplicación y del sistema operativo, y son responsables de gestionar adecuadamente su dispositivo y sus datos.</p>
+<h2>Artículo 4. Estimación temporal y exención de responsabilidad</h2>
+<p>La estimación temporal de la Aplicación es una referencia para la reflexión, generada mediante una fórmula sencilla que utiliza la fecha de nacimiento, país, género, altura, peso y respuestas sobre hábitos de vida introducidos por el usuario. No predice la duración real de la vida ni el estado de salud.</p>
+<p>La Aplicación no es un dispositivo médico y no diagnostica, trata, cura ni previene enfermedades, ni proporciona asesoramiento médico o de salud. Las decisiones de salud deben consultarse con un profesional cualificado. Si el lenguaje o la cuenta atrás de la Aplicación causa malestar, el usuario puede ocultar la estimación temporal o dejar de utilizarla.</p>
+<h2>Artículo 5. Contenido del usuario</h2>
+<p>Los usuarios conservan los derechos y asumen la responsabilidad sobre las metas, fotografías, notas y demás contenido que introduzcan o seleccionen. No deben utilizar contenido que infrinja derechos de autor, derechos de imagen, privacidad u otros derechos de terceros.</p>
+<p>La Aplicación no sube el contenido del usuario al servidor del operador.</p>
+<h2>Artículo 6. Datos y copias de seguridad</h2>
+<p>Los datos de la Aplicación se guardan únicamente en el dispositivo. Pueden perderse si el dispositivo se extravía o se daña, si se restablece el sistema operativo, si se desinstala la Aplicación o si el usuario los elimina. El usuario debe conservar por separado los datos importantes mediante la función de exportación de copias de seguridad.</p>
+<p>Los archivos JSON de copia de seguridad pueden no estar cifrados de forma independiente. El usuario debe elegir una ubicación segura y una aplicación externa de confianza. Los términos del servicio externo rigen el tratamiento o las pérdidas que se produzcan en dicho servicio.</p>
+<h2>Artículo 7. Conductas prohibidas</h2>
+<p>El usuario no debe infringir la legislación aplicable ni derechos de terceros, realizar ingeniería inversa o alterar la Aplicación, distribuir versiones maliciosas, interferir en su funcionamiento ni redistribuirla comercialmente sin autorización. Esta restricción no se aplica cuando la legislación aplicable permita expresamente dicha conducta.</p>
+<h2>Artículo 8. Cambios e interrupción del servicio</h2>
+<p>El operador puede modificar o dejar de ofrecer funciones de la Aplicación por motivos de mejora de calidad, seguridad, cumplimiento legal u operación. Cuando sea posible, los cambios importantes se comunicarán mediante una actualización de la Aplicación o la ficha de la tienda.</p>
+<h2>Artículo 9. Exclusión de garantías y limitación de responsabilidad</h2>
+<p>En la medida permitida por la ley aplicable, la Aplicación se ofrece «tal cual». El operador no garantiza el cumplimiento de las metas, la exactitud de los cálculos, ningún resultado psicológico, económico o de salud concreto, ni un funcionamiento ininterrumpido en todos los dispositivos.</p>
+<p>Esta limitación no se aplica a la conducta dolosa o negligencia grave del operador ni a responsabilidades que no puedan limitarse conforme a la normativa de protección de consumidores.</p>
+<h2>Artículo 10. Propiedad intelectual</h2>
+<p>Los derechos sobre el código, diseño, marcas y contenido creado por el operador pertenecen al operador o a sus legítimos titulares. Los derechos sobre las metas y notas creadas por los usuarios y las fotografías seleccionadas permanecen con el usuario o el titular original.</p>
+<h2>Artículo 11. Cambios en estos Términos</h2>
+<p>Cuando estos Términos cambien, la fecha de entrada en vigor y los cambios importantes se mostrarán en el documento público. El usuario que no esté de acuerdo puede dejar de utilizar la Aplicación y eliminar sus datos locales.</p>
+<h2>Artículo 12. Legislación aplicable y contacto</h2>
+<p>Estos Términos se rigen por las leyes de la República de Corea. Las controversias se someterán a los procedimientos y la jurisdicción establecidos por la legislación aplicable.</p>
+<p>Contacto: fireway365@gmail.com</p>
+<h2>Artículo 13. Idioma</h2>
+<p>La versión coreana de estos Términos es el texto original. Las demás versiones se facilitan para ayudar a los usuarios a comprenderlos. Si una traducción difiere de la versión coreana, prevalecerá esta última en la medida permitida por la legislación aplicable. Esta cláusula no limita los derechos de los consumidores ni otros derechos imperativos que no puedan ser objeto de renuncia conforme a la ley aplicable.</p></article></section>
+    <footer><span>Version 1.2 · Effective 2026-08-10</span><a href="mailto:fireway365@gmail.com">fireway365@gmail.com</a></footer>
+  </main>
+  <script>
+    (() => {
+      const supported = ["ko","en","ja","zh-CN","zh-TW","es"];
+      const params = new URLSearchParams(location.search);
+      const browser = navigator.language || 'ko';
+      const detected = browser.toLowerCase().startsWith('zh-tw') || browser.toLowerCase().startsWith('zh-hant') ? 'zh-TW' : browser.toLowerCase().startsWith('zh') ? 'zh-CN' : supported.find((item) => browser.toLowerCase().startsWith(item.toLowerCase())) || 'ko';
+      let language = supported.includes(params.get('lang')) ? params.get('lang') : detected;
+      let documentName = params.get('doc') === 'terms' ? 'terms' : 'privacy';
+      const selector = document.querySelector('#language');
+      const articles = [...document.querySelectorAll('[data-document]')];
+      const tabs = [...document.querySelectorAll('[data-select-document]')];
+      function render(replace = false) {
+        document.documentElement.lang = language;
+        selector.value = language;
+        articles.forEach((article) => { article.hidden = article.dataset.document !== documentName || article.dataset.language !== language; });
+        tabs.forEach((tab) => tab.setAttribute('aria-selected', String(tab.dataset.selectDocument === documentName)));
+        const url = new URL(location.href); url.searchParams.set('doc', documentName); url.searchParams.set('lang', language);
+        history[replace ? 'replaceState' : 'pushState']({}, '', url);
+        const title = articles.find((article) => !article.hidden)?.querySelector('h2')?.textContent || 'Limited Legal';
+        document.title = title;
+        window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+        updateRail();
+      }
+      function updateRail() {
+        const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+        const progress = Math.min(1, Math.max(0, scrollY / max));
+        document.querySelector('.time-used').style.height = (progress * 100) + '%';
+        document.querySelector('.time-now').style.top = 'calc(' + (progress * 100) + '% - 4px)';
+      }
+      selector.addEventListener('change', () => { language = selector.value; render(); });
+      tabs.forEach((tab) => tab.addEventListener('click', () => { documentName = tab.dataset.selectDocument; render(); }));
+      addEventListener('scroll', updateRail, { passive:true });
+      addEventListener('popstate', () => { const next = new URLSearchParams(location.search); documentName = next.get('doc') === 'terms' ? 'terms' : 'privacy'; language = supported.includes(next.get('lang')) ? next.get('lang') : detected; render(true); });
+      render(true);
+    })();
+  </script>
+</body>
+</html>
